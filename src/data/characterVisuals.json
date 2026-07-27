@@ -724,7 +724,7 @@
     "smallCharacterVideo": "/images/small_characters/傀影-默认-基建-Move-x1.webm",
     "backgroundImage": "/images/background/立绘_傀影_2.png",
     "backgroundShadow": true,
-    "backgroundPositionX":25,
+    "backgroundPositionX": 25,
     "backgroundPositionY": 45
   },
   "la-pluma": {
@@ -893,5 +893,2315 @@
     "backgroundShadow": true,
     "backgroundPositionX": 10,
     "backgroundPositionY": 46
+  },
+  "lancet2": {
+    "image": "/images/characters/Lancet-2.png",
+    "accent": "#64b5f6",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "castle3": {
+    "image": "/images/characters/Castle-3.png",
+    "accent": "#c45c5c",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "thrmex": {
+    "image": "/images/characters/THRM-EX.png",
+    "accent": "#f4a261",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "TLT": {
+    "image": "/images/characters/泰拉大陆调查团.png",
+    "accent": "#5a7a9e",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "uofficial": {
+    "image": "/images/characters/U-Official.png",
+    "accent": "#ffafcc",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "friston3": {
+    "image": "/images/characters/Friston-3.png",
+    "accent": "#4f8f7a",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "phonor0": {
+    "image": "/images/characters/PhonoR-0.png",
+    "accent": "#ffafcc",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "confess47": {
+    "image": "/images/characters/CONFESS-47.png",
+    "accent": "#d4a84f",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "gallus²": {
+    "image": "/images/characters/GALLUS².png",
+    "accent": "#7b6cff",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "LDY": {
+    "image": "/images/characters/罗德岛隐秘队.png",
+    "accent": "#d4a84f",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "Y": {
+    "image": "/images/characters/夜刀.png",
+    "accent": "#d4a84f",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "H": {
+    "image": "/images/characters/黑角.png",
+    "accent": "#4f8f7a",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "L": {
+    "image": "/images/characters/巡林者.png",
+    "accent": "#5a7a9e",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "DL": {
+    "image": "/images/characters/杜林.png",
+    "accent": "#7b6cff",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "12f": {
+    "image": "/images/characters/12F.png",
+    "accent": "#7b6cff",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "F": {
+    "image": "/images/characters/芬.png",
+    "accent": "#d4a84f",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "unknown1": {
+    "image": "/images/characters/香草.png",
+    "accent": "#d4a84f",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "unknown2": {
+    "image": "/images/characters/翎羽.png",
+    "accent": "#d4a84f",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "M": {
+    "image": "/images/characters/玫兰莎.png",
+    "accent": "#c45c5c",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "PPK": {
+    "image": "/images/characters/泡普卡.png",
+    "accent": "#c45c5c",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "K": {
+    "image": "/images/characters/卡缇.png",
+    "accent": "#4f8f7a",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "MG": {
+    "image": "/images/characters/米格鲁.png",
+    "accent": "#4f8f7a",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "B": {
+    "image": "/images/characters/斑点.png",
+    "accent": "#4f8f7a",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "unknown3": {
+    "image": "/images/characters/克洛丝.png",
+    "accent": "#5a7a9e",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "ADE": {
+    "image": "/images/characters/安德切尔.png",
+    "accent": "#5a7a9e",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "unknown4": {
+    "image": "/images/characters/炎熔.png",
+    "accent": "#7b6cff",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "F1": {
+    "image": "/images/characters/芙蓉.png",
+    "accent": "#64b5f6",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "AE": {
+    "image": "/images/characters/安赛尔.png",
+    "accent": "#64b5f6",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "SHD": {
+    "image": "/images/characters/史都华德.png",
+    "accent": "#7b6cff",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "unknown5": {
+    "image": "/images/characters/梓兰.png",
+    "accent": "#ffafcc",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "Y1": {
+    "image": "/images/characters/夜烟.png",
+    "accent": "#7b6cff",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "S": {
+    "image": "/images/characters/远山.png",
+    "accent": "#7b6cff",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "GLY": {
+    "image": "/images/characters/格雷伊.png",
+    "accent": "#7b6cff",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "unknown6": {
+    "image": "/images/characters/协律.png",
+    "accent": "#7b6cff",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "KD": {
+    "image": "/images/characters/卡达.png",
+    "accent": "#7b6cff",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "S1": {
+    "image": "/images/characters/深靛.png",
+    "accent": "#7b6cff",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "unknown7": {
+    "image": "/images/characters/布丁.png",
+    "accent": "#7b6cff",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "K1": {
+    "image": "/images/characters/杰西卡.png",
+    "accent": "#5a7a9e",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "LX": {
+    "image": "/images/characters/流星.png",
+    "accent": "#5a7a9e",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "HY": {
+    "image": "/images/characters/红云.png",
+    "accent": "#5a7a9e",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "M1": {
+    "image": "/images/characters/梅.png",
+    "accent": "#5a7a9e",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "B1": {
+    "image": "/images/characters/白雪.png",
+    "accent": "#5a7a9e",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "S2": {
+    "image": "/images/characters/松果.png",
+    "accent": "#5a7a9e",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "ABE": {
+    "image": "/images/characters/安比尔.png",
+    "accent": "#5a7a9e",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "S3": {
+    "image": "/images/characters/酸糖.png",
+    "accent": "#5a7a9e",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "Q": {
+    "image": "/images/characters/铅踝.png",
+    "accent": "#5a7a9e",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "unknown8": {
+    "image": "/images/characters/跃跃.png",
+    "accent": "#5a7a9e",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "unknown9": {
+    "image": "/images/characters/讯使.png",
+    "accent": "#d4a84f",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "unknown10": {
+    "image": "/images/characters/清道夫.png",
+    "accent": "#d4a84f",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "H1": {
+    "image": "/images/characters/红豆.png",
+    "accent": "#d4a84f",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "unknown11": {
+    "image": "/images/characters/豆苗.png",
+    "accent": "#d4a84f",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "unknown12": {
+    "image": "/images/characters/冬时.png",
+    "accent": "#d4a84f",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "D": {
+    "image": "/images/characters/杜宾.png",
+    "accent": "#c45c5c",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "C": {
+    "image": "/images/characters/缠丸.png",
+    "accent": "#c45c5c",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "D1": {
+    "image": "/images/characters/断罪者.png",
+    "accent": "#c45c5c",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "unknown13": {
+    "image": "/images/characters/霜叶.png",
+    "accent": "#c45c5c",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "ADE1": {
+    "image": "/images/characters/艾丝黛尔.png",
+    "accent": "#c45c5c",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "unknown14": {
+    "image": "/images/characters/慕斯.png",
+    "accent": "#c45c5c",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "K2": {
+    "image": "/images/characters/刻刀.png",
+    "accent": "#c45c5c",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "Y2": {
+    "image": "/images/characters/宴.png",
+    "accent": "#c45c5c",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "F2": {
+    "image": "/images/characters/芳汀.png",
+    "accent": "#c45c5c",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "LXH": {
+    "image": "/images/characters/罗小黑.png",
+    "accent": "#c45c5c",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "Y3": {
+    "image": "/images/characters/石英.png",
+    "accent": "#c45c5c",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "X": {
+    "image": "/images/characters/休谟斯.png",
+    "accent": "#c45c5c",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "F3": {
+    "image": "/images/characters/骋风.png",
+    "accent": "#c45c5c",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "L1": {
+    "image": "/images/characters/砾.png",
+    "accent": "#f4a261",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "unknown15": {
+    "image": "/images/characters/孑.png",
+    "accent": "#f4a261",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "unknown16": {
+    "image": "/images/characters/暗索.png",
+    "accent": "#f4a261",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "M2": {
+    "image": "/images/characters/末药.png",
+    "accent": "#64b5f6",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "E": {
+    "image": "/images/characters/嘉维尔.png",
+    "accent": "#64b5f6",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "SS": {
+    "image": "/images/characters/苏苏洛.png",
+    "accent": "#64b5f6",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "T": {
+    "image": "/images/characters/调香师.png",
+    "accent": "#64b5f6",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "L2": {
+    "image": "/images/characters/清流.png",
+    "accent": "#64b5f6",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "unknown17": {
+    "image": "/images/characters/褐果.png",
+    "accent": "#64b5f6",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "unknown18": {
+    "image": "/images/characters/角峰.png",
+    "accent": "#4f8f7a",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "unknown19": {
+    "image": "/images/characters/蛇屠箱.png",
+    "accent": "#4f8f7a",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "PP": {
+    "image": "/images/characters/泡泡.png",
+    "accent": "#4f8f7a",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "L3": {
+    "image": "/images/characters/露托.png",
+    "accent": "#4f8f7a",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "L4": {
+    "image": "/images/characters/坚雷.png",
+    "accent": "#4f8f7a",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "SH": {
+    "image": "/images/characters/深海色.png",
+    "accent": "#ffafcc",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "unknown20": {
+    "image": "/images/characters/地灵.png",
+    "accent": "#ffafcc",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "B2": {
+    "image": "/images/characters/波登可.png",
+    "accent": "#ffafcc",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "LBT": {
+    "image": "/images/characters/罗比菈塔.png",
+    "accent": "#ffafcc",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "Y4": {
+    "image": "/images/characters/伊桑.png",
+    "accent": "#f4a261",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "A": {
+    "image": "/images/characters/阿消.png",
+    "accent": "#f4a261",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "unknown21": {
+    "image": "/images/characters/维荻.png",
+    "accent": "#f4a261",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "Y5": {
+    "image": "/images/characters/云迹.png",
+    "accent": "#f4a261",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "F4": {
+    "image": "/images/characters/微风.png",
+    "accent": "#64b5f6",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "unknown22": {
+    "image": "/images/characters/瑰盐.png",
+    "accent": "#64b5f6",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "J": {
+    "image": "/images/characters/贾维.png",
+    "accent": "#d4a84f",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "Q1": {
+    "image": "/images/characters/青枳.png",
+    "accent": "#d4a84f",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "H2": {
+    "image": "/images/characters/红隼.png",
+    "accent": "#d4a84f",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "S4": {
+    "image": "/images/characters/松桐.png",
+    "accent": "#d4a84f",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "W": {
+    "image": "/images/characters/苇草.png",
+    "accent": "#d4a84f",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "unknown23": {
+    "image": "/images/characters/野鬃.png",
+    "accent": "#d4a84f",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "F5": {
+    "image": "/images/characters/历阵锐枪芬.png",
+    "accent": "#d4a84f",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "unknown24": {
+    "image": "/images/characters/极境.png",
+    "accent": "#d4a84f",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "unknown25": {
+    "image": "/images/characters/万顷.png",
+    "accent": "#d4a84f",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "Y6": {
+    "image": "/images/characters/夜半.png",
+    "accent": "#d4a84f",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "unknown26": {
+    "image": "/images/characters/渡桥.png",
+    "accent": "#d4a84f",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "G": {
+    "image": "/images/characters/晓歌.png",
+    "accent": "#d4a84f",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "unknown27": {
+    "image": "/images/characters/谜图.png",
+    "accent": "#d4a84f",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "E1": {
+    "image": "/images/characters/齐尔查克.png",
+    "accent": "#d4a84f",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "X1": {
+    "image": "/images/characters/寻澜.png",
+    "accent": "#d4a84f",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "S5": {
+    "image": "/images/characters/诗怀雅.png",
+    "accent": "#c45c5c",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "B3": {
+    "image": "/images/characters/鞭刃.png",
+    "accent": "#c45c5c",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "C1": {
+    "image": "/images/characters/苍苔.png",
+    "accent": "#c45c5c",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "unknown28": {
+    "image": "/images/characters/医生.png",
+    "accent": "#c45c5c",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "FK": {
+    "image": "/images/characters/芙兰卡.png",
+    "accent": "#c45c5c",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "unknown29": {
+    "image": "/images/characters/炎客.png",
+    "accent": "#c45c5c",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "unknown30": {
+    "image": "/images/characters/摩根.png",
+    "accent": "#c45c5c",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "LO": {
+    "image": "/images/characters/莱欧斯.png",
+    "accent": "#c45c5c",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "YL": {
+    "image": "/images/characters/因陀罗.png",
+    "accent": "#c45c5c",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "unknown31": {
+    "image": "/images/characters/燧石.png",
+    "accent": "#c45c5c",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "DGD": {
+    "image": "/images/characters/达格达.png",
+    "accent": "#c45c5c",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "DY": {
+    "image": "/images/characters/断崖.png",
+    "accent": "#c45c5c",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "unknown32": {
+    "image": "/images/characters/铎铃.png",
+    "accent": "#c45c5c",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "B4": {
+    "image": "/images/characters/柏喙.png",
+    "accent": "#c45c5c",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "ZC": {
+    "image": "/images/characters/战车.png",
+    "accent": "#c45c5c",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "K3": {
+    "image": "/images/characters/布洛卡.png",
+    "accent": "#c45c5c",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "H3": {
+    "image": "/images/characters/导火索.png",
+    "accent": "#c45c5c",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "unknown33": {
+    "image": "/images/characters/摆渡人.png",
+    "accent": "#c45c5c",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "Z": {
+    "image": "/images/characters/铸铁.png",
+    "accent": "#c45c5c",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "C2": {
+    "image": "/images/characters/赤冬.png",
+    "accent": "#c45c5c",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "HLsH": {
+    "image": "/images/characters/火龙S黑角.png",
+    "accent": "#c45c5c",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "H4": {
+    "image": "/images/characters/海沫.png",
+    "accent": "#c45c5c",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "L5": {
+    "image": "/images/characters/龙舌兰.png",
+    "accent": "#c45c5c",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "AD": {
+    "image": "/images/characters/奥达.png",
+    "accent": "#c45c5c",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "Y7": {
+    "image": "/images/characters/聆音.png",
+    "accent": "#c45c5c",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "TM": {
+    "image": "/images/characters/祐天寺若麦.png",
+    "accent": "#c45c5c",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "D2": {
+    "image": "/images/characters/哈蒂娅.png",
+    "accent": "#c45c5c",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "LLsK": {
+    "image": "/images/characters/雷狼龙S空爆.png",
+    "accent": "#c45c5c",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "L6": {
+    "image": "/images/characters/蓝毒.png",
+    "accent": "#5a7a9e",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "B5": {
+    "image": "/images/characters/白金.png",
+    "accent": "#5a7a9e",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "H5": {
+    "image": "/images/characters/灰喉.png",
+    "accent": "#5a7a9e",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "Y8": {
+    "image": "/images/characters/四月.png",
+    "accent": "#5a7a9e",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "H6": {
+    "image": "/images/characters/寒芒克洛丝.png",
+    "accent": "#5a7a9e",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "Y9": {
+    "image": "/images/characters/隐现.png",
+    "accent": "#5a7a9e",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "YX": {
+    "image": "/images/characters/陨星.png",
+    "accent": "#5a7a9e",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "unknown34": {
+    "image": "/images/characters/慑砂.png",
+    "accent": "#5a7a9e",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "JY": {
+    "image": "/images/characters/截云.png",
+    "accent": "#5a7a9e",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "AT": {
+    "image": "/images/characters/奥斯塔.png",
+    "accent": "#5a7a9e",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "X2": {
+    "image": "/images/characters/吉星.png",
+    "accent": "#5a7a9e",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "TK": {
+    "image": "/images/characters/天空盒.png",
+    "accent": "#5a7a9e",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "KA": {
+    "image": "/images/characters/苦艾.png",
+    "accent": "#7b6cff",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "TMM": {
+    "image": "/images/characters/特米米.png",
+    "accent": "#7b6cff",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "unknown35": {
+    "image": "/images/characters/雪绒.png",
+    "accent": "#7b6cff",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "TH": {
+    "image": "/images/characters/天火.png",
+    "accent": "#7b6cff",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "X3": {
+    "image": "/images/characters/星源.png",
+    "accent": "#7b6cff",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "M3": {
+    "image": "/images/characters/蜜蜡.png",
+    "accent": "#7b6cff",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "LET": {
+    "image": "/images/characters/莱恩哈特.png",
+    "accent": "#7b6cff",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "H7": {
+    "image": "/images/characters/寒檀.png",
+    "accent": "#7b6cff",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "unknown36": {
+    "image": "/images/characters/复奏.png",
+    "accent": "#7b6cff",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "B6": {
+    "image": "/images/characters/薄绿.png",
+    "accent": "#7b6cff",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "L7": {
+    "image": "/images/characters/爱丽丝.png",
+    "accent": "#7b6cff",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "unknown37": {
+    "image": "/images/characters/和弦.png",
+    "accent": "#7b6cff",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "FE": {
+    "image": "/images/characters/戴菲恩.png",
+    "accent": "#7b6cff",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "unknown38": {
+    "image": "/images/characters/炎狱炎熔.png",
+    "accent": "#7b6cff",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "unknown39": {
+    "image": "/images/characters/蚀清.png",
+    "accent": "#7b6cff",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "ALM": {
+    "image": "/images/characters/阿罗玛.png",
+    "accent": "#7b6cff",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "YL1": {
+    "image": "/images/characters/耶拉.png",
+    "accent": "#7b6cff",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "unknown40": {
+    "image": "/images/characters/洛洛.png",
+    "accent": "#7b6cff",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "unknown41": {
+    "image": "/images/characters/至简.png",
+    "accent": "#7b6cff",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "Z1": {
+    "image": "/images/characters/折光.png",
+    "accent": "#7b6cff",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "WM": {
+    "image": "/images/characters/温米.png",
+    "accent": "#7b6cff",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "misschristine": {
+    "image": "/images/characters/Miss.Christine.png",
+    "accent": "#7b6cff",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "TN": {
+    "image": "/images/characters/特克诺.png",
+    "accent": "#7b6cff",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "ME": {
+    "image": "/images/characters/梅尔.png",
+    "accent": "#ffafcc",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "Y10": {
+    "image": "/images/characters/稀音.png",
+    "accent": "#ffafcc",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "unknown42": {
+    "image": "/images/characters/衡沙.png",
+    "accent": "#ffafcc",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "H8": {
+    "image": "/images/characters/赫默.png",
+    "accent": "#64b5f6",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "Y11": {
+    "image": "/images/characters/亚叶.png",
+    "accent": "#64b5f6",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "W1": {
+    "image": "/images/characters/录武官.png",
+    "accent": "#64b5f6",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "X4": {
+    "image": "/images/characters/锡兰.png",
+    "accent": "#64b5f6",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "NE": {
+    "image": "/images/characters/诺威尔.png",
+    "accent": "#64b5f6",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "Y12": {
+    "image": "/images/characters/图耶.png",
+    "accent": "#64b5f6",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "unknown43": {
+    "image": "/images/characters/桑葚.png",
+    "accent": "#64b5f6",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "M4": {
+    "image": "/images/characters/蜜莓.png",
+    "accent": "#64b5f6",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "D3": {
+    "image": "/images/characters/哈洛德.png",
+    "accent": "#64b5f6",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "F6": {
+    "image": "/images/characters/濯尘芙蓉.png",
+    "accent": "#64b5f6",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "CM": {
+    "image": "/images/characters/刺玫.png",
+    "accent": "#64b5f6",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "unknown44": {
+    "image": "/images/characters/明椒.png",
+    "accent": "#64b5f6",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "unknown45": {
+    "image": "/images/characters/莎草.png",
+    "accent": "#64b5f6",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "W2": {
+    "image": "/images/characters/乌啾.png",
+    "accent": "#64b5f6",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "FX": {
+    "image": "/images/characters/风絮.png",
+    "accent": "#64b5f6",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "unknown46": {
+    "image": "/images/characters/吽.png",
+    "accent": "#4f8f7a",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "S6": {
+    "image": "/images/characters/深律.png",
+    "accent": "#4f8f7a",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "S7": {
+    "image": "/images/characters/森西.png",
+    "accent": "#4f8f7a",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "H9": {
+    "image": "/images/characters/红.png",
+    "accent": "#f4a261",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "H10": {
+    "image": "/images/characters/槐琥.png",
+    "accent": "#f4a261",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "KK": {
+    "image": "/images/characters/卡夫卡.png",
+    "accent": "#f4a261",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "W3": {
+    "image": "/images/characters/乌有.png",
+    "accent": "#f4a261",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "unknown47": {
+    "image": "/images/characters/裁度.png",
+    "accent": "#f4a261",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "L8": {
+    "image": "/images/characters/雷蛇.png",
+    "accent": "#4f8f7a",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "S8": {
+    "image": "/images/characters/深巡.png",
+    "accent": "#4f8f7a",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "unknown48": {
+    "image": "/images/characters/可颂.png",
+    "accent": "#4f8f7a",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "BS": {
+    "image": "/images/characters/拜松.png",
+    "accent": "#4f8f7a",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "H11": {
+    "image": "/images/characters/火神.png",
+    "accent": "#4f8f7a",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "Z2": {
+    "image": "/images/characters/折桠.png",
+    "accent": "#4f8f7a",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "unknown49": {
+    "image": "/images/characters/石棉.png",
+    "accent": "#4f8f7a",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "unknown50": {
+    "image": "/images/characters/暮落.png",
+    "accent": "#4f8f7a",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "CEN": {
+    "image": "/images/characters/车尔尼.png",
+    "accent": "#4f8f7a",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "S9": {
+    "image": "/images/characters/闪击.png",
+    "accent": "#4f8f7a",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "B7": {
+    "image": "/images/characters/暴雨.png",
+    "accent": "#4f8f7a",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "H12": {
+    "image": "/images/characters/灰毫.png",
+    "accent": "#4f8f7a",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "H13": {
+    "image": "/images/characters/火哨.png",
+    "accent": "#4f8f7a",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "unknown51": {
+    "image": "/images/characters/极光.png",
+    "accent": "#4f8f7a",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "H14": {
+    "image": "/images/characters/洋灰.png",
+    "accent": "#4f8f7a",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "FL": {
+    "image": "/images/characters/菲莱.png",
+    "accent": "#4f8f7a",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "unknown52": {
+    "image": "/images/characters/裂响.png",
+    "accent": "#4f8f7a",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "PL": {
+    "image": "/images/characters/普罗旺斯.png",
+    "accent": "#5a7a9e",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "ML": {
+    "image": "/images/characters/玫拉.png",
+    "accent": "#5a7a9e",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "SL": {
+    "image": "/images/characters/守林人.png",
+    "accent": "#5a7a9e",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "AZL": {
+    "image": "/images/characters/安哲拉.png",
+    "accent": "#5a7a9e",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "ZY": {
+    "image": "/images/characters/子月.png",
+    "accent": "#5a7a9e",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "unknown53": {
+    "image": "/images/characters/熔泉.png",
+    "accent": "#5a7a9e",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "AL": {
+    "image": "/images/characters/埃拉托.png",
+    "accent": "#5a7a9e",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "unknown54": {
+    "image": "/images/characters/矩.png",
+    "accent": "#5a7a9e",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "GLY1": {
+    "image": "/images/characters/承曦格雷伊.png",
+    "accent": "#5a7a9e",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "unknown55": {
+    "image": "/images/characters/冰酿.png",
+    "accent": "#5a7a9e",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "unknown56": {
+    "image": "/images/characters/雪猎.png",
+    "accent": "#5a7a9e",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "SD": {
+    "image": "/images/characters/水灯心.png",
+    "accent": "#5a7a9e",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "K4": {
+    "image": "/images/characters/空构.png",
+    "accent": "#f4a261",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "Y13": {
+    "image": "/images/characters/崖心.png",
+    "accent": "#f4a261",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "unknown57": {
+    "image": "/images/characters/雪雉.png",
+    "accent": "#f4a261",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "unknown58": {
+    "image": "/images/characters/杏仁.png",
+    "accent": "#f4a261",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "W4": {
+    "image": "/images/characters/巫恋.png",
+    "accent": "#ffafcc",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "H15": {
+    "image": "/images/characters/海霓.png",
+    "accent": "#ffafcc",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "GL": {
+    "image": "/images/characters/格劳克斯.png",
+    "accent": "#ffafcc",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "D4": {
+    "image": "/images/characters/但书.png",
+    "accent": "#ffafcc",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "X5": {
+    "image": "/images/characters/小满.png",
+    "accent": "#ffafcc",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "F7": {
+    "image": "/images/characters/掠风.png",
+    "accent": "#ffafcc",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "K5": {
+    "image": "/images/characters/凯瑟琳.png",
+    "accent": "#ffafcc",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "AN": {
+    "image": "/images/characters/阿兰娜.png",
+    "accent": "#ffafcc",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "K6": {
+    "image": "/images/characters/空.png",
+    "accent": "#ffafcc",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "HD": {
+    "image": "/images/characters/海蒂.png",
+    "accent": "#ffafcc",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "CH": {
+    "image": "/images/characters/三角初华.png",
+    "accent": "#ffafcc",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "Y14": {
+    "image": "/images/characters/月禾.png",
+    "accent": "#ffafcc",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "J1": {
+    "image": "/images/characters/九色鹿.png",
+    "accent": "#ffafcc",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "X6": {
+    "image": "/images/characters/夏栎.png",
+    "accent": "#ffafcc",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "X7": {
+    "image": "/images/characters/行箸.png",
+    "accent": "#ffafcc",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "YT": {
+    "image": "/images/characters/撷英调香师.png",
+    "accent": "#ffafcc",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "L9": {
+    "image": "/images/characters/凛视.png",
+    "accent": "#ffafcc",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "BB": {
+    "image": "/images/characters/波卜.png",
+    "accent": "#ffafcc",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "TN1": {
+    "image": "/images/characters/伯塔尼.png",
+    "accent": "#ffafcc",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "PD": {
+    "image": "/images/characters/佩德洛.png",
+    "accent": "#ffafcc",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "S10": {
+    "image": "/images/characters/狮蝎.png",
+    "accent": "#f4a261",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "Q2": {
+    "image": "/images/characters/绮良.png",
+    "accent": "#f4a261",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "H16": {
+    "image": "/images/characters/八幡海铃.png",
+    "accent": "#f4a261",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "unknown59": {
+    "image": "/images/characters/食铁兽.png",
+    "accent": "#f4a261",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "JX": {
+    "image": "/images/characters/见行者.png",
+    "accent": "#f4a261",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "L10": {
+    "image": "/images/characters/罗宾.png",
+    "accent": "#f4a261",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "H17": {
+    "image": "/images/characters/霜华.png",
+    "accent": "#f4a261",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "Q3": {
+    "image": "/images/characters/钼铅.png",
+    "accent": "#f4a261",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "BN": {
+    "image": "/images/characters/贝娜.png",
+    "accent": "#f4a261",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "F8": {
+    "image": "/images/characters/风丸.png",
+    "accent": "#f4a261",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "Y15": {
+    "image": "/images/characters/双月.png",
+    "accent": "#f4a261",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "unknown60": {
+    "image": "/images/characters/若叶睦.png",
+    "accent": "#f4a261",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "X8": {
+    "image": "/images/characters/锡人.png",
+    "accent": "#f4a261",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "DB": {
+    "image": "/images/characters/蒂比.png",
+    "accent": "#f4a261",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "K7": {
+    "image": "/images/characters/空弦.png",
+    "accent": "#5a7a9e",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "H18": {
+    "image": "/images/characters/灰烬.png",
+    "accent": "#5a7a9e",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "H19": {
+    "image": "/images/characters/鸿雪.png",
+    "accent": "#5a7a9e",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "YL2": {
+    "image": "/images/characters/焰狐龙梓兰.png",
+    "accent": "#5a7a9e",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "unknown61": {
+    "image": "/images/characters/远牙.png",
+    "accent": "#5a7a9e",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "w1": {
+    "image": "/images/characters/W.png",
+    "accent": "#5a7a9e",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "RLC": {
+    "image": "/images/characters/假日威龙陈.png",
+    "accent": "#5a7a9e",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "NY": {
+    "image": "/images/characters/娜仁图亚.png",
+    "accent": "#5a7a9e",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "Z3": {
+    "image": "/images/characters/推进之王.png",
+    "accent": "#d4a84f",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "C3": {
+    "image": "/images/characters/嵯峨.png",
+    "accent": "#d4a84f",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "Y16": {
+    "image": "/images/characters/焰尾.png",
+    "accent": "#d4a84f",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "LYH": {
+    "image": "/images/characters/凛御银灰.png",
+    "accent": "#d4a84f",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "Y17": {
+    "image": "/images/characters/谬因.png",
+    "accent": "#7b6cff",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "KB": {
+    "image": "/images/characters/刻俄柏.png",
+    "accent": "#7b6cff",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "MLE": {
+    "image": "/images/characters/玛露西尔.png",
+    "accent": "#7b6cff",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "KA1": {
+    "image": "/images/characters/卡涅利安.png",
+    "accent": "#7b6cff",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "C4": {
+    "image": "/images/characters/圣聆初雪.png",
+    "accent": "#7b6cff",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "LPD": {
+    "image": "/images/characters/荒芜拉普兰德.png",
+    "accent": "#7b6cff",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "H20": {
+    "image": "/images/characters/黑键.png",
+    "accent": "#7b6cff",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "Y18": {
+    "image": "/images/characters/维伊.png",
+    "accent": "#7b6cff",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "ZH": {
+    "image": "/images/characters/烛煌.png",
+    "accent": "#7b6cff",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "Z4": {
+    "image": "/images/characters/真言.png",
+    "accent": "#7b6cff",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "AJN": {
+    "image": "/images/characters/安洁莉娜.png",
+    "accent": "#ffafcc",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "unknown62": {
+    "image": "/images/characters/铃兰.png",
+    "accent": "#ffafcc",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "X9": {
+    "image": "/images/characters/溯光星源.png",
+    "accent": "#ffafcc",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "MZ": {
+    "image": "/images/characters/麦哲伦.png",
+    "accent": "#ffafcc",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "KD1": {
+    "image": "/images/characters/浊心斯卡蒂.png",
+    "accent": "#ffafcc",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "unknown63": {
+    "image": "/images/characters/魔王.png",
+    "accent": "#ffafcc",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "H21": {
+    "image": "/images/characters/淬羽赫默.png",
+    "accent": "#ffafcc",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "B8": {
+    "image": "/images/characters/白铁.png",
+    "accent": "#ffafcc",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "NT": {
+    "image": "/images/characters/娜斯提.png",
+    "accent": "#ffafcc",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "unknown64": {
+    "image": "/images/characters/酒神.png",
+    "accent": "#ffafcc",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "D5": {
+    "image": "/images/characters/缄默德克萨斯.png",
+    "accent": "#f4a261",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "rY": {
+    "image": "/images/characters/麒麟R夜刀.png",
+    "accent": "#f4a261",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "S11": {
+    "image": "/images/characters/琳琅诗怀雅.png",
+    "accent": "#f4a261",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "WD": {
+    "image": "/images/characters/温蒂.png",
+    "accent": "#f4a261",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "NT1": {
+    "image": "/images/characters/新约能天使.png",
+    "accent": "#f4a261",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "Y19": {
+    "image": "/images/characters/归溟幽灵鲨.png",
+    "accent": "#f4a261",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "AL1": {
+    "image": "/images/characters/艾拉.png",
+    "accent": "#f4a261",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "XC": {
+    "image": "/images/characters/引星棘刺.png",
+    "accent": "#f4a261",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "Y20": {
+    "image": "/images/characters/夜莺.png",
+    "accent": "#64b5f6",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "L11": {
+    "image": "/images/characters/流明.png",
+    "accent": "#64b5f6",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "CAL": {
+    "image": "/images/characters/纯烬艾雅法拉.png",
+    "accent": "#64b5f6",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "YYW": {
+    "image": "/images/characters/焰影苇草.png",
+    "accent": "#64b5f6",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "unknown65": {
+    "image": "/images/characters/缇缇.png",
+    "accent": "#64b5f6",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "KE": {
+    "image": "/images/characters/凯尔希·思衡托.png",
+    "accent": "#64b5f6",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "unknown66": {
+    "image": "/images/characters/瑕光.png",
+    "accent": "#4f8f7a",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "HK": {
+    "image": "/images/characters/涤火杰西卡.png",
+    "accent": "#4f8f7a",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "unknown67": {
+    "image": "/images/characters/机械师.png",
+    "accent": "#4f8f7a",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "XX": {
+    "image": "/images/characters/斩业星熊.png",
+    "accent": "#4f8f7a",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "B9": {
+    "image": "/images/characters/贝洛内.png",
+    "accent": "#c45c5c",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "B10": {
+    "image": "/images/characters/仇白.png",
+    "accent": "#c45c5c",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "Z5": {
+    "image": "/images/characters/丰川祥子.png",
+    "accent": "#c45c5c",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "L12": {
+    "image": "/images/characters/怒潮凛冬.png",
+    "accent": "#c45c5c",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "E2": {
+    "image": "/images/characters/百炼嘉维尔.png",
+    "accent": "#c45c5c",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "NDY": {
+    "image": "/images/characters/维娜·维多利亚.png",
+    "accent": "#c45c5c",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "CC": {
+    "image": "/images/characters/赤刃明霄陈.png",
+    "accent": "#c45c5c",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "unknown68": {
+    "image": "/images/characters/耀骑士临光.png",
+    "accent": "#c45c5c",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "Z6": {
+    "image": "/images/characters/止颂.png",
+    "accent": "#c45c5c",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "unknown69": {
+    "image": "/images/characters/圣约送葬人.png",
+    "accent": "#c45c5c",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "SJ": {
+    "image": "/images/characters/司霆惊蛰.png",
+    "accent": "#c45c5c",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "unknown70": {
+    "image": "/images/characters/响石.png",
+    "accent": "#4f8f7a",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "BX": {
+    "image": "/images/characters/暴行.png",
+    "accent": "#c45c5c",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "K8": {
+    "image": "/images/characters/空爆.png",
+    "accent": "#5a7a9e",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "YJY": {
+    "image": "/images/characters/月见夜.png",
+    "accent": "#c45c5c",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "unknown71": {
+    "image": "/images/characters/猎蜂.png",
+    "accent": "#c45c5c",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "unknown72": {
+    "image": "/images/characters/杰克.png",
+    "accent": "#c45c5c",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "Y21": {
+    "image": "/images/characters/夜魔.png",
+    "accent": "#7b6cff",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "GLN": {
+    "image": "/images/characters/格拉尼.png",
+    "accent": "#d4a84f",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
+  },
+  "zhengyi": {
+    "image": "/images/characters/正义骑士号.png",
+    "accent": "#5a7a9e",
+    "backgroundShadow": true,
+    "backgroundPositionX": 0,
+    "backgroundPositionY": 45
   }
 }
