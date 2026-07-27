@@ -6,9 +6,10 @@
   "scripts": {
     "dev": "vite",
     "build": "vue-tsc -b && vite build",
-    "preview": "vite preview",
+    "preview": "npm run build && wrangler dev",
     "prob:simulate": "node scripts/probability-simulation.mjs",
-    "vectors:sync": "node scripts/sync-character-vectors.mjs"
+    "vectors:sync": "node scripts/sync-character-vectors.mjs",
+    "deploy": "npm run build && wrangler deploy"
   },
   "dependencies": {
     "html-to-image": "^1.11.13",
@@ -17,11 +18,13 @@
     "vue-router": "^4.6.2"
   },
   "devDependencies": {
+    "@cloudflare/vite-plugin": "^1.47.0",
     "@types/node": "^24.12.2",
     "@vitejs/plugin-vue": "^6.0.5",
     "@vue/tsconfig": "^0.9.1",
     "typescript": "~6.0.2",
     "vite": "^8.0.4",
-    "vue-tsc": "^3.2.6"
+    "vue-tsc": "^3.2.6",
+    "wrangler": "^4.114.0"
   }
 }

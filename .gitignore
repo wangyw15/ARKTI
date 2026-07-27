@@ -60,3 +60,8 @@ repomix-output.xml
 
 # potential claude processing
 CLAUDE.md
+
+# wrangler files
+.wrangler
+.dev.vars*
+!.dev.vars.example
